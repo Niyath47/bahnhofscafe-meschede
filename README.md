@@ -13,6 +13,7 @@ npm run preview
 
 - Westfalenpost, 15.05.2026 — opening article (Ilka Trudewind)
 - Sauerland.com — business listing and shopfront photo
+- Client-supplied sign photo (`public/images/sign.jpg`) — hero image
 - Too Good To Go — bakery surprise bag (4,2 ★, 12 € → 4 €)
 - OpenStreetMap — map embed and coordinates
 

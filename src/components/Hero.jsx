@@ -71,12 +71,13 @@ export default function Hero() {
         <motion.div className="hero__visual" {...rise(0.2)}>
           <figure className="hero__frame">
             <FallbackImage
-              src="/images/cafe-real.webp"
-              alt="Außenansicht des Bahnhofscafés Meschede mit Hermes PaketShop"
-              width="1200"
-              height="800"
+              src="/images/sign.jpg"
+              alt="Leuchtschild und Eingang des Bahnhofscafés Meschede mit Hermes PaketShop"
+              width="960"
+              height="1280"
+              style={{ objectPosition: 'center 42%' }}
             />
-            <figcaption>Bahnhofscafé Meschede · Le-Puy-Straße 20</figcaption>
+            <figcaption>Le-Puy-Straße 20 · Meschede</figcaption>
           </figure>
           <div className="hero__plate" aria-hidden="true">
             <span>01</span>
