@@ -1184,6 +1184,62 @@ button {
   }
 }
 
+/* Small type was sized for desktop signage; lift it for phone reading. */
+@media (max-width: 760px) {
+  .brand__text small {
+    font-size: 0.65rem;
+  }
+
+  .statusbar__inner {
+    font-size: 0.72rem;
+  }
+
+  .ticker__track > span {
+    font-size: 0.78rem;
+  }
+
+  .eyebrow,
+  .section__head .mono {
+    font-size: 0.75rem;
+  }
+
+  .btn {
+    font-size: 0.75rem;
+  }
+
+  .hero__meta span,
+  .hero__frame figcaption,
+  .hero__plate,
+  .story-visual figcaption,
+  .board__foot,
+  .footer-bottom {
+    font-size: 0.7rem;
+  }
+
+  .stamp {
+    font-size: 0.6rem;
+  }
+
+  .menu-aside__note,
+  .board__top strong,
+  .board__id,
+  .story-quote cite,
+  .hermes-facts span,
+  .tgt-card .mono,
+  .tgt-rows div,
+  .contact-note,
+  .map-frame__label,
+  .footer-col h3 {
+    font-size: 0.72rem;
+    line-height: 1.6;
+  }
+
+  .board__desc,
+  .tgt-card p {
+    font-size: 0.9rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
