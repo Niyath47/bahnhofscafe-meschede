@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
-import FallbackImage from './FallbackImage.jsx'
+import FallbackImage, { imagePath } from './FallbackImage.jsx'
 
 const TICKER_ITEMS = [
   'Kaffee & Tee',
@@ -71,7 +71,7 @@ export default function Hero() {
         <motion.div className="hero__visual" {...rise(0.2)}>
           <figure className="hero__frame">
             <FallbackImage
-              src="/images/sign.jpg"
+              src={imagePath('sign.jpg')}
               alt="Leuchtschild und Eingang des Bahnhofscafés Meschede mit Hermes PaketShop"
               width="960"
               height="1280"

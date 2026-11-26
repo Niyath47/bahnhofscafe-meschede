@@ -1,4 +1,5 @@
 import Reveal from './Reveal.jsx'
+import { imagePath } from './FallbackImage.jsx'
 
 export default function Story() {
   return (
@@ -33,7 +34,7 @@ export default function Story() {
           <Reveal delay={120} className="story-visual">
             <figure style={{ margin: 0 }}>
               <img
-                src="/images/team-press.jpg"
+                src={imagePath('team-press.jpg')}
                 alt="Lara-Sofia Bernert und Esther Zadach im neuen Bahnhofscafé Meschede"
                 loading="lazy"
                 width="1200"

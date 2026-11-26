@@ -1,5 +1,5 @@
 import Reveal from './Reveal.jsx'
-import FallbackImage from './FallbackImage.jsx'
+import FallbackImage, { imagePath } from './FallbackImage.jsx'
 
 export default function Hermes() {
   return (
@@ -14,7 +14,7 @@ export default function Hermes() {
           <Reveal>
             <figure className="hermes-visual">
               <FallbackImage
-                src="/images/cafe-real.webp"
+                src={imagePath('cafe-real.webp')}
                 alt="Bahnhofscafé Meschede mit Hermes PaketShop an der Tür"
                 loading="lazy"
                 width="1200"
